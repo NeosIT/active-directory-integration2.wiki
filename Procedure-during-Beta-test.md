@@ -16,8 +16,8 @@
 
     ```
     mysqldump -t -h [host] -u [username] -p [password] [wp_prod_database] wp_options --where="option_name LIKE 'AD_%'" > wp_options.sql
-    mysqldump -t -h [host]-u [username] -p [password] [wp_prod_database] wp_users --where="id > 1" > wp_users.sql
-    mysqldump -t -h [host]-u [username] -p [password] [wp_prod_database] wp_usermeta --where="user_id > 1" > wp_usermeta.sql
+    mysqldump -t -h [host] -u [username] -p [password] [wp_prod_database] wp_users --where="id > 1" > wp_users.sql
+    mysqldump -t -h [host] -u [username] -p [password] [wp_prod_database] wp_usermeta --where="user_id > 1" > wp_usermeta.sql
     ```
 
  Please adjust the table names if you use a different prefix and re-adjust them inside SQL files after the export has been run.
