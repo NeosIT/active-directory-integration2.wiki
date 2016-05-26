@@ -34,15 +34,9 @@
 
 ## Install the new ADI version
 - Clone the active-directory-integration2 repository or download the latest repository from https://github.com/NeosIT/active-directory-integration2/archive/master.zip
-- Follow the instructions to update all dependencies - after the beta test we will provide a ready-to-go package
-
+- Follow the instructions to update all dependencies - after the beta test we will provide a ready-to-go package. To install composer follow the instructions on https://getcomposer.org/download/.
     ```
     # install composer
-    php -r "readfile('https://getcomposer.org/installer');" > composer-setup.php
-    php -r "if (hash('SHA384', file_get_contents('composer-setup.php')) === 'fd26ce67e3b237fffd5e5544b45b0d92c41a4afe3e3f778e942e43ce6be197b9cdc7c251dcde6e2a52297ea269370680') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); }"
-    php composer-setup.php
-    php -r "unlink('composer-setup.php');"
-    #
     cd active-directory-integration2
     # install dependencies of ADI 2
     php ~/composer.phar install
