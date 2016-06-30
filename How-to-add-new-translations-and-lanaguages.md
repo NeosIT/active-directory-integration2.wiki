@@ -18,5 +18,8 @@ Translations for other languages than English and German can be easily added. Pl
  - _e
  - esc_html_
 4. Apply with *OK*
-5. Push the button *Update*
-6. not-translated strings should appear
+5. Enable twig cache (active-directory-integration2\classes\Multisite\View\TwigContainer.php line 172)
+6. Visit every site containing ADI strings (Active Directory Integration > Configuration, Test authentication, Sync to AD, Sync to WordPress, Users, a user profile, Profile assignment, Profile options)
+7. Disable twig cache
+8. Push the button *Update*
+9. not-translated strings should appear
